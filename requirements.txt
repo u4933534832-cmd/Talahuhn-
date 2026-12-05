@@ -1,0 +1,8 @@
+# Abhaengigkeiten des Startprojekts
+pandas>=2.0
+numpy>=1.24
+requests>=2.31
+matplotlib>=3.7
+
+# Optional, wenn du spaeter an echte Boersen anbindest:
+# ccxt>=4.0

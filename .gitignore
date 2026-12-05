@@ -1,0 +1,16 @@
+# Geheimnisse NIE ins Repo
+.env
+*.key
+secrets.json
+
+# Daten und Umgebung
+.venv/
+__pycache__/
+*.pyc
+data/*.csv
+data/*.json
+outputs/
+
+# Editor
+.vscode/
+.idea/
